@@ -2,29 +2,29 @@
   "schemaVersion": 1,
   "product": "ZTC",
   "channel": "preview",
-  "version": "0.26.0-beta.1",
-  "sourceSha": "f5a73b0d43721158734afe4beb672388cb70aa14",
+  "version": "0.28.0-beta.1",
+  "sourceSha": "9c85c0fc5e8a872ebf5b7bcd3447874c784646e6",
   "platform": "darwin-arm64",
-  "publishedAt": "2026-11-20T12:41:20.000Z",
+  "publishedAt": "2026-11-30T02:23:06.000Z",
   "npm": {
     "name": "@zergai/ztc",
-    "version": "0.26.0-beta.1",
-    "integrity": "sha512-TiY5Th0Hr88cX2uhwVJ3xOAE9hqPsE2KFVTq6NuGOwBPUraSxXN/8RdaLDMnPxDiinVQ6JX8SBuPaWl3YVtJTw==",
-    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.26.0-beta.1.tgz"
+    "version": "0.28.0-beta.1",
+    "integrity": "sha512-1gHJLN4ScRhtLvYZ3Ek4ATlwwcVqjifouVli5gGP1RLnN8CcehM3A4SNT4vPx4FXf16OpuhGuw5ej3uXJ5VS9Q==",
+    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.28.0-beta.1.tgz"
   },
   "runtime": {
     "nodeVersion": "22.23.2",
-    "manifestSha256": "3e6543bb14649c66840ad00757a7aef31feee92365800443858ce62536904fd2"
+    "manifestSha256": "4d60692f722604ec337cef10d033a2af9c95270a758388e85266d1d25ff46cd9"
   },
   "assets": {
     "archive": {
-      "url": "https://github.com/Epoch-ML/ztc-releases/releases/download/ztc-desktop-preview-v0.26.0-beta.1/ztc.app.tar.gz",
-      "sha256": "75d4ef64f5c82f16d2fa60afa5c63b0e0a2e10f6ab44cfa3398c7e08383b29d6",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdnF1YTUraU9ITVpCa0xNMDJVeDB5LzB5NGtZdlFjaDZiZENuTGt6amxhNHhYZVlTYWJZTGhtUHVLQ085cFBuOGZORnJsSGorcHR5RXl5bmpWVkt3ZGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTgzMjE2CWZpbGU6enRjLmFwcC50YXIuZ3oKdzVEV2ttMTVuZGw4VFNXVVNZS3lhTXlGd2M4aThZV1VwdzRLUDdaWGVBczRjczd2SFlLR2JZS1FYY3crNnRGTEI1QzBNSDdNeTlua2JQZUVpcEVrRHc9PQo="
+      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.28.0-beta.1/ztc.app.tar.gz",
+      "sha256": "f58331890a0b7c7cf5f6a7261e924cf3c3220d81209766e1466f77955a4879a6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdmtVNGowS1BGaVNMOVJkbEhJYzBBV21MZ1JQenlVQm1veFgyVnY0TFU5Y1JBSm5aY2xibzF4NmphWGExc3h6bG8zeEJpREZha09kcVlKQ014ZU9XendFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEwNDY2CWZpbGU6enRjLmFwcC50YXIuZ3oKK3hOek1nejMrU3ZCVUh0MzF2SmtGWk53aHd0L2dnRGVxMVk5NTFlOEdDQlArQVd2d1YvRlZTU1dMb2ZiSG45dzFuNmxyQkJOTnlsOGgydmpLQ3pqQ2c9PQo="
     },
     "dmg": {
-      "url": "https://github.com/Epoch-ML/ztc-releases/releases/download/ztc-desktop-preview-v0.26.0-beta.1/ztc_0.26.0-beta.1_aarch64.dmg",
-      "sha256": "8aac74ff8d0814a8b6431b46ba29ba988ec9c56720259c32fcfff8803f32debf"
+      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.28.0-beta.1/ztc_0.28.0-beta.1_aarch64.dmg",
+      "sha256": "a5a27aa65b7adb1162a1f08c0b06a591cb8e750d418515f6af3e4fa374285036"
     }
   },
   "bundle": {
