@@ -1,14 +1,17 @@
 {
   "schema_version": 1,
   "product": "ZTC",
-  "version": "0.28.0-beta.1",
-  "notes": "• Restart ZTC from the crash banner to reattach a fresh agent to your live desktop window without closing running panes or tabs.\n• Inspect edits natively in the desktop app with a GPU file tree sidebar, fuzzy picker, diff-colored file preview, and Kitty images.\n• Configure shortcuts, theme, and scrollback in the native Preferences modal, share redacted sessions, and use cross-platform defaults.\n• Desktop title bar now surfaces a live health chip for UI and IPC stalls, and the public installer accepts zergai.com download URLs.",
-  "pub_date": "2026-11-30T02:23:06.000Z",
+  "version": "0.30.0-beta.1",
+  "notes": "• Desktop launches inherit your login shell PATH and run login shells in shell panes.\n• Desktop panes keep clear of each other and the status bar.",
+  "pub_date": "2026-12-01T05:16:38.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "sha256": "f58331890a0b7c7cf5f6a7261e924cf3c3220d81209766e1466f77955a4879a6",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdmtVNGowS1BGaVNMOVJkbEhJYzBBV21MZ1JQenlVQm1veFgyVnY0TFU5Y1JBSm5aY2xibzF4NmphWGExc3h6bG8zeEJpREZha09kcVlKQ014ZU9XendFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDEwNDY2CWZpbGU6enRjLmFwcC50YXIuZ3oKK3hOek1nejMrU3ZCVUh0MzF2SmtGWk53aHd0L2dnRGVxMVk5NTFlOEdDQlArQVd2d1YvRlZTU1dMb2ZiSG45dzFuNmxyQkJOTnlsOGgydmpLQ3pqQ2c9PQo=",
-      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.28.0-beta.1/ztc.app.tar.gz"
+      "sha256": "c2fac24fac786bc4dea531cde00e7d78d363ac5201bcc195d8d8577c49d3c0c6",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdmxWVXBMUXNyY2Y4OXhVMitRQ3JwVVl4eU13N3EzeXk4VFBYd0VIV09sOGMvak1pNTV4RFduZHFtcUNjdTZvRHZwTUVIcXkrQjlGUVAvVTZrOFE4a1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA5MDQ1CWZpbGU6enRjLmFwcC50YXIuZ3oKQUc2ckt0L2NEdjExOVFyajU2RTNpc29VTHNZL2NXanVENmRyZ3BGWHc2NlBOUjlNYkJJbFZlZDBQNXpQNWNCL2c5emNKT2JORTlJbGk1cHEvTGpTQnc9PQo=",
+      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.30.0-beta.1/ztc.app.tar.gz"
     }
-  }
+  },
+  "changes": [
+    "Desktop launches inherit your login shell PATH and run login shells in shell panes."
+  ]
 }
