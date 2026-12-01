@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "product": "ZTC",
+  "channel": "preview",
+  "version": "0.30.0-beta.1",
+  "release_tag": "ztc-desktop-preview-v0.30.0-beta.1",
+  "source_repository": "Epoch-ML/zerg",
+  "source_sha": "adb212e452afceda612485c19ea01d9af3dbf6ef",
+  "source_ref": "refs/tags/ztc-desktop-preview-v0.30.0-beta.1",
+  "requested_at": "2026-12-01T05:16:38.000Z",
+  "npm": {
+    "name": "@zergai/ztc",
+    "version": "0.30.0-beta.1",
+    "integrity": "sha512-T5fCPYFTaTFQkOO/hvqGC7gowwgNt/1t4dJwoz+NEAF+hmRYD97yeKZjB5L4zzZ0JbwnqVvGNYHdVV/LbrzWMw==",
+    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.30.0-beta.1.tgz"
+  },
+  "whats_new": [
+    "Desktop launches inherit your login shell PATH and run login shells in shell panes.",
+    "Desktop panes keep clear of each other and the status bar."
+  ],
+  "changes": [
+    "Desktop launches inherit your login shell PATH and run login shells in shell panes."
+  ]
+}
