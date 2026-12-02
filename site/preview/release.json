@@ -2,29 +2,29 @@
   "schemaVersion": 1,
   "product": "ZTC",
   "channel": "preview",
-  "version": "0.30.0-beta.1",
-  "sourceSha": "adb212e452afceda612485c19ea01d9af3dbf6ef",
+  "version": "0.31.0-beta.1",
+  "sourceSha": "8eaa0e13a7231623852d769f69d8dbe3ddb111ab",
   "platform": "darwin-arm64",
-  "publishedAt": "2026-12-01T05:16:38.000Z",
+  "publishedAt": "2026-12-02T22:02:09.000Z",
   "npm": {
     "name": "@zergai/ztc",
-    "version": "0.30.0-beta.1",
-    "integrity": "sha512-T5fCPYFTaTFQkOO/hvqGC7gowwgNt/1t4dJwoz+NEAF+hmRYD97yeKZjB5L4zzZ0JbwnqVvGNYHdVV/LbrzWMw==",
-    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.30.0-beta.1.tgz"
+    "version": "0.31.0-beta.1",
+    "integrity": "sha512-wICO+rUpfs2yDfaP50UEC/d++azY+OB8NsRl4o1lLzjhQqRrcTyDHDgiNAVFLMxyPLP0M9uDvcpM+J5syUmKbg==",
+    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.31.0-beta.1.tgz"
   },
   "runtime": {
     "nodeVersion": "22.23.2",
-    "manifestSha256": "8e353dbb5dadd9598ec7b9fe2d31626df44fee6e9e6f941755b3ddc58729adcd"
+    "manifestSha256": "85520ac2609e0df617981f8d80044e4538a29358a821e0462dd6588c72c94d87"
   },
   "assets": {
     "archive": {
-      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.30.0-beta.1/ztc.app.tar.gz",
-      "sha256": "c2fac24fac786bc4dea531cde00e7d78d363ac5201bcc195d8d8577c49d3c0c6",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdmxWVXBMUXNyY2Y4OXhVMitRQ3JwVVl4eU13N3EzeXk4VFBYd0VIV09sOGMvak1pNTV4RFduZHFtcUNjdTZvRHZwTUVIcXkrQjlGUVAvVTZrOFE4a1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTA5MDQ1CWZpbGU6enRjLmFwcC50YXIuZ3oKQUc2ckt0L2NEdjExOVFyajU2RTNpc29VTHNZL2NXanVENmRyZ3BGWHc2NlBOUjlNYkJJbFZlZDBQNXpQNWNCL2c5emNKT2JORTlJbGk1cHEvTGpTQnc9PQo="
+      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.31.0-beta.1/ztc.app.tar.gz",
+      "sha256": "902fb9e8c8e0475458d9aafb77cfd3f219441de69d5b96a9ed0cf52a790d7515",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdnA0TVAzTHFLZ1lOODFWTGx2aXkxeEV0Qk4yRmk2S01uSWdMYXQ5KzJmYnF2WC9QUmxMMTlzLzZOYzZKWGF1TERwMnIxbUd0N0xGOWhIWDNUb3BPQmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3MzkxCWZpbGU6enRjLmFwcC50YXIuZ3oKT2xYMHJuT2xGK0lUZWVrc2tvNjNuNVJLZFRWVU42K1FIbHV5R1h6YVl6ZExsY3FUSHI5cTNrWGQvci9HU2V2bzIxbHE4bzJiZXd3eUtTOUEyeDBvREE9PQo="
     },
     "dmg": {
-      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.30.0-beta.1/ztc_0.30.0-beta.1_aarch64.dmg",
-      "sha256": "bb271674fae6f0bf82c793aba4de6c46a47202a6becdb05b295eb8c4e13d1b42"
+      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.31.0-beta.1/ztc_0.31.0-beta.1_aarch64.dmg",
+      "sha256": "7c7c79a31ec4f109f637949072006a33039bf8bd7ac76afe7557963ae8417067"
     }
   },
   "bundle": {

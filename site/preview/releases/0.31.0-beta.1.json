@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "product": "ZTC",
+  "version": "0.31.0-beta.1",
+  "channel": "preview",
+  "platform": "darwin-aarch64",
+  "bundle_identifier": "dev.zerg.zterm",
+  "source_sha": "8eaa0e13a7231623852d769f69d8dbe3ddb111ab",
+  "apple_notarized": true,
+  "artifacts": [
+    {
+      "name": "ztc.app.tar.gz",
+      "sha256": "902fb9e8c8e0475458d9aafb77cfd3f219441de69d5b96a9ed0cf52a790d7515"
+    },
+    {
+      "name": "ztc.app.tar.gz.sig",
+      "sha256": "e6e12e55761db2a02e3032daab71a994762bb3d2eb63e5c754ec8dc45ce167f5"
+    },
+    {
+      "name": "ztc_0.31.0-beta.1_aarch64.dmg",
+      "sha256": "7c7c79a31ec4f109f637949072006a33039bf8bd7ac76afe7557963ae8417067"
+    }
+  ]
+}
