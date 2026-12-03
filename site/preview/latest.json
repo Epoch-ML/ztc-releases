@@ -1,22 +1,14 @@
 {
   "schema_version": 1,
   "product": "ZTC",
-  "version": "0.31.0-beta.1",
-  "notes": "• Start, watch, attach to, collect, and stop hosted ZTC cloud threads on Zerg Router with ztc cloud and ztc auth --cloud.\n• Harden shell handoffs, run and work checks, hooks, headless runs, prompt caching, and Zerg Router turn cancellation.\n• ztc cloud collect guards outgoing pushes and PRs against secrets and scope leaks and leaves suspended runtimes suspended.\n• Hosted ZTC runtimes isolate git probes, keep built-in permission profiles intact, and strip terminal escapes in cloud views.",
-  "pub_date": "2026-12-02T22:02:09.000Z",
+  "version": "0.32.0-beta.1",
+  "notes": "• Restore your full desktop workspace after restarts with saved tabs, splits, detached windows, file tree, and dimmed terminal scrollback.\n• Auto-resume Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Copilot, Cursor, Pi, ZTC child panes, and shells in their live folders.\n• Use the native macOS File menu, Cmd+O switcher, or /workspace to save, name, duplicate, pin, and switch between desktop sessions.\n• Resume sessions directly for every supported CLI with resume subcommands and configure recovery and scrollback options in Preferences.",
+  "pub_date": "2026-12-03T23:29:17.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "sha256": "902fb9e8c8e0475458d9aafb77cfd3f219441de69d5b96a9ed0cf52a790d7515",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdnA0TVAzTHFLZ1lOODFWTGx2aXkxeEV0Qk4yRmk2S01uSWdMYXQ5KzJmYnF2WC9QUmxMMTlzLzZOYzZKWGF1TERwMnIxbUd0N0xGOWhIWDNUb3BPQmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjU3MzkxCWZpbGU6enRjLmFwcC50YXIuZ3oKT2xYMHJuT2xGK0lUZWVrc2tvNjNuNVJLZFRWVU42K1FIbHV5R1h6YVl6ZExsY3FUSHI5cTNrWGQvci9HU2V2bzIxbHE4bzJiZXd3eUtTOUEyeDBvREE9PQo=",
-      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.31.0-beta.1/ztc.app.tar.gz"
+      "sha256": "a9b648e37c896c69af14d8db775b843f36a468b21f6aebdf6ff0900a30cdb156",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaC9LcXNEMnJPdm5Kalo4SDExQ3dJMzlXTkZSOUd1bVIvOXloclRqTnNMUzc5RC9ZNy81M0k4dktWTytyL3Z0UndtaE5veXgvTEVUWHBWMEd6ZzRyVGRRc3h2eWt2MHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzQ4NjY5CWZpbGU6enRjLmFwcC50YXIuZ3oKY1JRNDhsOUkvWjFXREcrcmExdkNtZndWeW1jWm84Z05VMjZYeFF1aG9EUWhEeitaNTFobUVjMnU5SUxqdE9hM0hyRUdBUlJBN2E0alNTanM3MU5xQlE9PQo=",
+      "url": "https://zergai.com/downloads/ztc/releases/ztc-desktop-preview-v0.32.0-beta.1/ztc.app.tar.gz"
     }
-  },
-  "changes": [
-    "ztc cloud collect --push checks everything it is about to push, before your branch moves.",
-    "A second name for the ztc cloud key stops ZTC from starting under a limiting profile.",
-    "ztc cloud collect and stop leave a suspended machine suspended.",
-    "A hosted ZTC runtime no longer runs git's configured programs, and keeps its built-in permission profiles.",
-    "docs/cloud.md and the README describe what the CLI and Router do.",
-    "The cloud sign-in can be inspected and ended."
-  ]
+  }
 }
