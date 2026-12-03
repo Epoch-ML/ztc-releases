@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "product": "ZTC",
+  "channel": "preview",
+  "version": "0.31.0-beta.1",
+  "release_tag": "ztc-desktop-preview-v0.31.0-beta.1",
+  "source_repository": "Epoch-ML/zerg",
+  "source_sha": "8eaa0e13a7231623852d769f69d8dbe3ddb111ab",
+  "source_ref": "refs/tags/ztc-desktop-preview-v0.31.0-beta.1",
+  "requested_at": "2026-12-02T22:02:09.000Z",
+  "npm": {
+    "name": "@zergai/ztc",
+    "version": "0.31.0-beta.1",
+    "integrity": "sha512-wICO+rUpfs2yDfaP50UEC/d++azY+OB8NsRl4o1lLzjhQqRrcTyDHDgiNAVFLMxyPLP0M9uDvcpM+J5syUmKbg==",
+    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.31.0-beta.1.tgz"
+  },
+  "whats_new": [
+    "Start, watch, attach to, collect, and stop hosted ZTC cloud threads on Zerg Router with ztc cloud and ztc auth --cloud.",
+    "Harden shell handoffs, run and work checks, hooks, headless runs, prompt caching, and Zerg Router turn cancellation.",
+    "ztc cloud collect guards outgoing pushes and PRs against secrets and scope leaks and leaves suspended runtimes suspended.",
+    "Hosted ZTC runtimes isolate git probes, keep built-in permission profiles intact, and strip terminal escapes in cloud views."
+  ],
+  "changes": [
+    "ztc cloud collect --push checks everything it is about to push, before your branch moves.",
+    "A second name for the ztc cloud key stops ZTC from starting under a limiting profile.",
+    "ztc cloud collect and stop leave a suspended machine suspended.",
+    "A hosted ZTC runtime no longer runs git's configured programs, and keeps its built-in permission profiles.",
+    "docs/cloud.md and the README describe what the CLI and Router do.",
+    "The cloud sign-in can be inspected and ended."
+  ]
+}
