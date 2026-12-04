@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "product": "ZTC",
+  "channel": "preview",
+  "version": "0.32.0-beta.1",
+  "release_tag": "ztc-desktop-preview-v0.32.0-beta.1",
+  "source_repository": "Epoch-ML/zerg",
+  "source_sha": "92dc78621f620c64e6e5ebb2138d8ef88b473e7a",
+  "source_ref": "refs/tags/ztc-desktop-preview-v0.32.0-beta.1",
+  "requested_at": "2026-12-03T23:29:17.000Z",
+  "npm": {
+    "name": "@zergai/ztc",
+    "version": "0.32.0-beta.1",
+    "integrity": "sha512-Mt+cpWWZTAVfuboIKh3rLZjCujPH4bE3i6La33iP/jLW+zSrwQEzpfvGsvYJfEer/ybzEpouo4xIkhxsrrCI9A==",
+    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.32.0-beta.1.tgz"
+  },
+  "whats_new": [
+    "Restore your full desktop workspace after restarts with saved tabs, splits, detached windows, file tree, and dimmed terminal scrollback.",
+    "Auto-resume Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Copilot, Cursor, Pi, ZTC child panes, and shells in their live folders.",
+    "Use the native macOS File menu, Cmd+O switcher, or /workspace to save, name, duplicate, pin, and switch between desktop sessions.",
+    "Resume sessions directly for every supported CLI with resume subcommands and configure recovery and scrollback options in Preferences."
+  ],
+  "changes": []
+}
