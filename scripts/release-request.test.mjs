@@ -1418,7 +1418,7 @@ test("workflow documents the target-scoped Rust advisory exception and audits No
   assert.match(workflow, /cargo tree --target all -i quick-xml/);
   assert.match(
     workflow,
-    /cargo audit --file packages\/zterm\/Cargo\.lock[\s\\\n]+--ignore RUSTSEC-2026-0194[\s\\\n]+--ignore RUSTSEC-2026-0195/,
+    /bash scripts\/zterm-cargo-audit\.sh[\s\\\n]+--ignore RUSTSEC-2026-0194[\s\\\n]+--ignore RUSTSEC-2026-0195/,
   );
   assert.match(workflow, /npm audit --audit-level=moderate --prefix release-index/);
   assert.match(workflow, /npm audit --omit=dev --audit-level=moderate/);
