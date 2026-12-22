@@ -329,7 +329,7 @@ jobs:
           path: |
             ~/.cargo/git
             ~/.cargo/registry
-          key: zterm-${{ runner.os }}-${{ runner.arch }}-rust-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('source/ztc/packages/zterm/Cargo.lock') }}
+          key: zterm-${{ runner.os }}-${{ runner.arch }}-rust-${{ env.RUST_TOOLCHAIN }}-${{ hashFiles('source/ztc/Cargo.lock','source/ztc/packages/zterm/Cargo.lock') }}
           restore-keys: |
             zterm-${{ runner.os }}-${{ runner.arch }}-rust-${{ env.RUST_TOOLCHAIN }}-
 
@@ -371,7 +371,7 @@ jobs:
               --locked --manifest-path packages/zterm/Cargo.toml 2>&1
           )"
           grep -F "nothing to print" <<<"$macos_quick_xml_tree"
-          cargo audit --file packages/zterm/Cargo.lock \
+          bash scripts/zterm-cargo-audit.sh \
             --ignore RUSTSEC-2026-0194 \
             --ignore RUSTSEC-2026-0195
           npm run test:zterm:smoke
@@ -386,7 +386,7 @@ jobs:
             --release \
             --target aarch64-apple-darwin \
             --manifest-path packages/zterm/Cargo.toml
-          binary="packages/zterm/target/aarch64-apple-darwin/release/zterm"
+          binary="target/aarch64-apple-darwin/release/zterm"
           [[ -x "$binary" ]]
           [[ "$(file -b "$binary")" == *"arm64"* ]]
           [[ "$($binary --version)" == "zterm-$ZTERM_RELEASE_VERSION" ]]
@@ -394,7 +394,7 @@ jobs:
       - name: Package unsigned ztc.app
         working-directory: source/ztc
         env:
-          ZTERM_BINARY_PATH: packages/zterm/target/aarch64-apple-darwin/release/zterm
+          ZTERM_BINARY_PATH: target/aarch64-apple-darwin/release/zterm
           ZTERM_BUNDLE_DIR: ${{ env.ZTERM_BUNDLE_ROOT }}
         shell: bash
         run: |
