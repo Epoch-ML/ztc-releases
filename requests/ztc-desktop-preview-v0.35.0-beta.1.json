@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "product": "ZTC",
+  "channel": "preview",
+  "version": "0.35.0-beta.1",
+  "release_tag": "ztc-desktop-preview-v0.35.0-beta.1",
+  "source_repository": "Epoch-ML/zerg",
+  "source_sha": "58ecc9f9e824544f293897fe7869c4595ee094d8",
+  "source_ref": "refs/tags/ztc-desktop-preview-v0.35.0-beta.1",
+  "requested_at": "2026-12-22T23:02:31.000Z",
+  "npm": {
+    "name": "@zergai/ztc",
+    "version": "0.35.0-beta.1",
+    "integrity": "sha512-5AQSstcBWgEF50n0R4HqjnElgh2rzOyJoWmtnLvbFYu4e8Fb2DBlSdnhrBfYBeTQEWoBecg1SwdIGqQ4XvQMZw==",
+    "tarballUrl": "https://registry.npmjs.org/@zergai/ztc/-/ztc-0.35.0-beta.1.tgz"
+  },
+  "whats_new": [
+    "Fixes and improvements."
+  ],
+  "changes": []
+}
