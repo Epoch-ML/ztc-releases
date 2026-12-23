@@ -71,8 +71,13 @@ dmg_sha=$(field assets.dmg.sha256)
 archive_sha=$(field assets.archive.sha256)
 for value in "$runtime_sha" "$dmg_sha" "$archive_sha"; do printf '%s\n' "$value" | grep -Eq '^[0-9a-f]{64}$' || fail 'release checksum is invalid.'; done
 if [ "$channel" = stable ]; then tag=ztc-desktop-v$version; else tag=ztc-desktop-preview-v$version; fi
-base=https://github.com/Epoch-ML/ztc-releases/releases/download/$tag
 dmg_url=$(field assets.dmg.url)
+# Both assets are on one base: ZergHub, zergai.com's redirect, or legacy GitHub Releases.
+case "$dmg_url" in
+  https://hub.zergai.com/*) base=https://hub.zergai.com/downloads/epoch/ztc-releases/releases/$tag ;;
+  https://zergai.com/*) base=https://zergai.com/downloads/ztc/releases/$tag ;;
+  *) base=https://github.com/Epoch-ML/ztc-releases/releases/download/$tag ;;
+esac
 [ "$dmg_url" = "$base/ztc_${version}_aarch64.dmg" ] && [ "$(field assets.archive.url)" = "$base/ztc.app.tar.gz" ] || fail 'release asset escaped its exact repository, tag or filename.'
 [ "$(field npm.tarballUrl)" = "https://registry.npmjs.org/@zergai/ztc/-/ztc-$npm_version.tgz" ] || fail 'npm artifact escaped its exact package version.'
 printf '%s\n' "$(field npm.integrity)" | grep -Eq '^sha512-[A-Za-z0-9+/]{86}==$' || fail 'npm artifact integrity is invalid.'
